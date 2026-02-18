@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Dimsum - Menu Digital Profesional</title>
+    <style>
+        :root {
+            --primary: #e67e22; 
+            --secondary: #d35400;
+            --whatsapp: #25d366;
+            --bg-color: #fff9f4;
+            --text-dark: #2d3436;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header dengan Efek Overlay */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('makanan.jpg') center/cover;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--primary);
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            margin: 0;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+            letter-spacing: 3px;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--secondary);
+            border-bottom: 2px solid var(--primary);
+            display: inline-block;
+            margin: 30px 0 20px;
+            width: 100%;
+            padding-bottom: 5px;
+        }
+
+        /* Menu Card Style */
+        .menu-grid {
+            display: grid;
+            gap: 25px;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .foto-produk {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .info {
+            padding: 20px;
+        }
+
+        .harga {
+            font-size: 1.4em;
+            color: var(--secondary);
+            font-weight: bold;
+            display: block;
+            margin: 10px 0;
+        }
+
+        .btn-order {
+            display: block;
+            width: 100%;
+            background-color: var(--whatsapp);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: 0.3s;
+        }
+
+        /* Info Tambahan Box */
+        .info-box {
+            background: #fff;
+            border-left: 5px solid var(--primary);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .testimoni {
+            font-style: italic;
+            background: #eee;
+            padding: 15px;
+            border-radius: 15px;
+            margin-top: 10px;
+            font-size: 0.9em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #2d3436;
+            color: #dfe6e9;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AROMA DIMSUM</h1>
+        <p>Dimsum Premium & Chili Oil Homemade</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="info-box">
+            <h3 style="margin-top:0; color:var(--secondary);">📌 Info Warung</h3>
+            <p>⏰ <b>Jam Buka:</b> 11.00 - 21.00 WIB</p>
+            <p>🛵 <b>Area COD:</b> Sekitar Gresik Kota (Free Ongkir min. 2 porsi)</p>
+            <p>✨ <b>Kualitas:</b> 100% Halal & Tanpa Pengawet</p>
+        </div>
+
+        <h2 class="section-title">Menu Utama (Best Seller)</h2>
+        
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="makanan.jpg" alt="Dimsum Mix" class="foto-produk">
+                <div class="info">
+                    <h3>Dimsum Mix (Isi 4)</h3>
+                    <p>Campuran topping wortel, udang, dan jamur. Daging ayamnya kerasa banget!</p>
+                    <span class="harga">Rp 15.000</span>
+                    <a href="https://wa.me/62895358814387?text=Halo%20Aroma%20Dimsum,%20saya%20mau%20pesan%20Dimsum%20Mix" class="btn-order">Pesan Sekarang</a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="makanan.jpg" alt="Pangsit Chili Oil" class="foto-produk">
+                <div class="info">
+                    <h3>Pangsit Chili Oil</h3>
+                    <p>Pangsit kenyal dengan siraman Chili Oil pedas gurih yang bikin nagih.</p>
+                    <span class="harga">Rp 12.000</span>
+                    <a href="https://wa.me/62895358814387?text=Halo%20Aroma%20Dimsum,%20saya%20mau%20pesan%20Pangsit%20Chili%20Oil" class="btn-order">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Menu Spesial</h2>
+
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="makanan.jpg" alt="Dimsum Mentai" class="foto-produk">
+                <div class="info">
+                    <h3>Dimsum Mentai Bakar</h3>
+                    <p>Dimsum dengan topping saus mentai yang di-torch sampai aromanya smoky.</p>
+                    <span class="harga">Rp 20.000</span>
+                    <a href="https://wa.me/62895358814387?text=Halo%20Aroma%20Dimsum,%20saya%20mau%20pesan%20Dimsum%20Mentai" class="btn-order">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Apa Kata Mereka?</h2>
+        <div class="testimoni">
+            "Dimsumnya montok-montok, chili oilnya juara! Langganan banget di sini." <br>
+            <b>- Pelanggan Setia</b>
+        </div>
+
+    </div>
+
+    <footer>
+        <p><b>Aroma Dimsum Gresik</b></p>
+        <p>Dibuat dengan ❤️ di HP pakai Spck Editor</p>
+        <p>&copy; 2026 Aroma Dimsum Digital</p>
+    </footer>
+
+</body>
+</html>
